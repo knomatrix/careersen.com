@@ -1,0 +1,8 @@
+# Careersen — AI-readable content
+Website: https://careersen.com
+Contact: info@careersen.com
+
+Public product information may be referenced and summarized with attribution. This does not grant rights to private app data or third-party marks. No blanket training license is asserted.
+Product reference: https://careersen.com/llms.txt
+Full text: https://careersen.com/llms-full.txt
+Automation disclosure: https://careersen.com/about/#notes

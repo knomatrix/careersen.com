@@ -1,0 +1,332 @@
+{
+  "workday": {
+    "name": "Workday",
+    "ats": true,
+    "local": "assets/source-logos/workday.png"
+  },
+  "greenhouse": {
+    "name": "Greenhouse",
+    "ats": true,
+    "local": "assets/source-logos/greenhouse.png"
+  },
+  "lever": {
+    "name": "Lever",
+    "ats": true,
+    "local": "assets/source-logos/lever.png"
+  },
+  "ashby": {
+    "name": "Ashby",
+    "ats": true,
+    "local": "assets/source-logos/ashby.png"
+  },
+  "sap-successfactors": {
+    "name": "SAP SuccessFactors",
+    "ats": true,
+    "local": "assets/source-logos/sap-successfactors.png"
+  },
+  "oracle-cloud": {
+    "name": "Oracle Cloud",
+    "ats": true,
+    "local": "assets/source-logos/oracle-cloud.png"
+  },
+  "icims": {
+    "name": "iCIMS",
+    "ats": true,
+    "local": "assets/source-logos/icims.png"
+  },
+  "smartrecruiters": {
+    "name": "SmartRecruiters",
+    "ats": true,
+    "local": "assets/source-logos/smartrecruiters.png"
+  },
+  "taleo": {
+    "name": "Taleo",
+    "ats": true,
+    "local": "assets/source-logos/taleo.png"
+  },
+  "avature": {
+    "name": "Avature",
+    "ats": true,
+    "local": "assets/source-logos/avature.png"
+  },
+  "phenom": {
+    "name": "Phenom",
+    "ats": true,
+    "local": "assets/source-logos/phenom.png"
+  },
+  "eightfold": {
+    "name": "Eightfold",
+    "ats": true,
+    "local": "assets/source-logos/eightfold.png"
+  },
+  "workable": {
+    "name": "Workable",
+    "ats": true,
+    "local": "assets/source-logos/workable.png"
+  },
+  "jobvite": {
+    "name": "Jobvite",
+    "ats": true,
+    "local": "assets/source-logos/jobvite.png"
+  },
+  "adp-recruiting": {
+    "name": "ADP Recruiting",
+    "ats": true,
+    "local": "assets/source-logos/adp-recruiting.png"
+  },
+  "ukg-recruiting": {
+    "name": "UKG Recruiting",
+    "ats": true,
+    "local": "assets/source-logos/ukg-recruiting.png"
+  },
+  "dayforce": {
+    "name": "Dayforce",
+    "ats": true,
+    "local": "assets/source-logos/dayforce.png"
+  },
+  "bamboohr": {
+    "name": "BambooHR",
+    "ats": true,
+    "local": "assets/source-logos/bamboohr.png"
+  },
+  "recruitee": {
+    "name": "Recruitee",
+    "ats": true,
+    "local": "assets/source-logos/recruitee.png"
+  },
+  "personio": {
+    "name": "Personio",
+    "ats": true,
+    "local": "assets/source-logos/personio.png"
+  },
+  "teamtailor": {
+    "name": "Teamtailor",
+    "ats": true,
+    "local": "assets/source-logos/teamtailor.png"
+  },
+  "pinpoint": {
+    "name": "Pinpoint",
+    "ats": true,
+    "local": "assets/source-logos/pinpoint.png"
+  },
+  "jazzhr": {
+    "name": "JazzHR",
+    "ats": true,
+    "local": "assets/source-logos/jazzhr.png"
+  },
+  "breezyhr": {
+    "name": "BreezyHR",
+    "ats": true,
+    "local": "assets/source-logos/breezyhr.png"
+  },
+  "rippling": {
+    "name": "Rippling",
+    "ats": true,
+    "local": "assets/source-logos/rippling.png"
+  },
+  "darwinbox": {
+    "name": "Darwinbox",
+    "ats": true,
+    "local": "assets/source-logos/darwinbox.png"
+  },
+  "pageup": {
+    "name": "PageUp",
+    "ats": true,
+    "local": "assets/source-logos/pageup.png"
+  },
+  "cornerstone": {
+    "name": "Cornerstone",
+    "ats": true,
+    "local": "assets/source-logos/cornerstone.png"
+  },
+  "wellfound": {
+    "name": "Wellfound",
+    "ats": true,
+    "local": "assets/source-logos/wellfound.png"
+  },
+  "we-work-remotely": {
+    "name": "We Work Remotely",
+    "ats": true,
+    "local": "assets/source-logos/we-work-remotely.png"
+  },
+  "trakstar-hire": {
+    "name": "Trakstar Hire",
+    "ats": true,
+    "local": "assets/source-logos/trakstar-hire.png"
+  },
+  "ambitionbox": {
+    "name": "AmbitionBox",
+    "ats": true,
+    "local": "assets/source-logos/ambitionbox.png"
+  },
+  "ripplehire": {
+    "name": "RippleHire",
+    "ats": true,
+    "local": "assets/source-logos/ripplehire.png"
+  },
+  "peoplestrong": {
+    "name": "PeopleStrong",
+    "ats": true,
+    "local": "assets/source-logos/peoplestrong.png"
+  },
+  "foundit": {
+    "name": "Foundit",
+    "ats": true,
+    "local": "assets/source-logos/foundit.png"
+  },
+  "tal-net": {
+    "name": "Tal.net",
+    "ats": true,
+    "local": "assets/source-logos/tal-net.png"
+  },
+  "talentrecruit": {
+    "name": "TalentRecruit",
+    "ats": true,
+    "local": "assets/source-logos/talentrecruit.png"
+  },
+  "turbohire": {
+    "name": "TurboHire",
+    "ats": true,
+    "local": "assets/source-logos/turbohire.png"
+  },
+  "freshteam": {
+    "name": "Freshteam",
+    "ats": true,
+    "local": "assets/source-logos/freshteam.png"
+  },
+  "tallite": {
+    "name": "Tallite",
+    "ats": true,
+    "local": "assets/source-logos/tallite.png"
+  },
+  "goldman-sachs": {
+    "name": "Goldman Sachs",
+    "ats": false,
+    "local": "assets/source-logos/goldman-sachs.png"
+  },
+  "morgan-stanley": {
+    "name": "Morgan Stanley",
+    "ats": false,
+    "local": "assets/source-logos/morgan-stanley.png"
+  },
+  "jpmorgan-chase": {
+    "name": "JPMorgan Chase",
+    "ats": false,
+    "local": "assets/source-logos/jpmorgan-chase.png"
+  },
+  "barclays": {
+    "name": "Barclays",
+    "ats": false,
+    "local": "assets/source-logos/barclays.png"
+  },
+  "citi": {
+    "name": "Citi",
+    "ats": false,
+    "local": "assets/source-logos/citi.png"
+  },
+  "pwc": {
+    "name": "PwC",
+    "ats": false,
+    "local": "assets/source-logos/pwc.png"
+  },
+  "ey": {
+    "name": "EY",
+    "ats": false,
+    "local": "assets/source-logos/ey.png"
+  },
+  "deloitte": {
+    "name": "Deloitte",
+    "ats": false,
+    "local": "assets/source-logos/deloitte.png"
+  },
+  "kpmg": {
+    "name": "KPMG",
+    "ats": false,
+    "local": "assets/source-logos/kpmg.png"
+  },
+  "accenture": {
+    "name": "Accenture",
+    "ats": false,
+    "local": "assets/source-logos/accenture.png"
+  },
+  "bcg": {
+    "name": "BCG",
+    "ats": false,
+    "local": "assets/source-logos/bcg.png"
+  },
+  "bain-company": {
+    "name": "Bain & Company",
+    "ats": false,
+    "local": "assets/source-logos/bain-company.png"
+  },
+  "intel": {
+    "name": "Intel",
+    "ats": false,
+    "local": "assets/source-logos/intel.png"
+  },
+  "nvidia": {
+    "name": "NVIDIA",
+    "ats": false,
+    "local": "assets/source-logos/nvidia.png"
+  },
+  "cisco": {
+    "name": "Cisco",
+    "ats": false,
+    "local": "assets/source-logos/cisco.png"
+  },
+  "salesforce": {
+    "name": "Salesforce",
+    "ats": false,
+    "local": "assets/source-logos/salesforce.png"
+  },
+  "adobe": {
+    "name": "Adobe",
+    "ats": false,
+    "local": "assets/source-logos/adobe.png"
+  },
+  "samsung": {
+    "name": "Samsung",
+    "ats": false,
+    "local": "assets/source-logos/samsung.png"
+  },
+  "netflix": {
+    "name": "Netflix",
+    "ats": false,
+    "local": "assets/source-logos/netflix.png"
+  },
+  "amazon": {
+    "name": "Amazon",
+    "ats": false,
+    "local": "assets/source-logos/amazon.png"
+  },
+  "google": {
+    "name": "Google",
+    "ats": false,
+    "local": "assets/source-logos/google.png"
+  },
+  "meta": {
+    "name": "Meta",
+    "ats": false,
+    "local": "assets/source-logos/meta.png"
+  },
+  "microsoft": {
+    "name": "Microsoft",
+    "ats": false,
+    "local": "assets/source-logos/microsoft.png"
+  },
+  "dell": {
+    "name": "Dell",
+    "ats": false,
+    "local": "assets/source-logos/dell.png"
+  },
+  "apple": {
+    "name": "Apple",
+    "ats": false,
+    "local": "assets/source-logos/apple.png"
+  },
+  "ibm": {
+    "name": "IBM",
+    "ats": false,
+    "local": "assets/source-logos/ibm.png"
+  }
+}

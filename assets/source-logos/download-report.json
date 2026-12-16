@@ -1,0 +1,266 @@
+{
+  "citi": {
+    "local": null,
+    "source": null
+  },
+  "kpmg": {
+    "local": null,
+    "source": null
+  },
+  "accenture": {
+    "local": "/assets/source-logos/accenture.svg",
+    "source": "https://logoapi.sh/accenture.com.svg?fallback=404"
+  },
+  "pwc": {
+    "local": "/assets/source-logos/pwc.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/pwc.svg"
+  },
+  "meta": {
+    "local": "/assets/source-logos/meta.svg",
+    "source": "https://logoapi.sh/meta.com.svg?fallback=404"
+  },
+  "adobe": {
+    "local": "/assets/source-logos/adobe.svg",
+    "source": "https://logoapi.sh/adobe.com.svg?fallback=404"
+  },
+  "bain-company": {
+    "local": "/assets/source-logos/bain-company.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/bain-company-logo.svg"
+  },
+  "goldman-sachs": {
+    "local": "/assets/source-logos/goldman-sachs.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/goldman-sachs.svg"
+  },
+  "netflix": {
+    "local": "/assets/source-logos/netflix.svg",
+    "source": "https://logoapi.sh/netflix.com.svg?fallback=404"
+  },
+  "google": {
+    "local": "/assets/source-logos/google.svg",
+    "source": "https://logoapi.sh/google.com.svg?fallback=404"
+  },
+  "samsung": {
+    "local": "/assets/source-logos/samsung.svg",
+    "source": "https://logoapi.sh/samsung.com.svg?fallback=404"
+  },
+  "deloitte": {
+    "local": "/assets/source-logos/deloitte.svg",
+    "source": "https://logoapi.sh/deloitte.com.svg?fallback=404"
+  },
+  "morgan-stanley": {
+    "local": "/assets/source-logos/morgan-stanley.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/morgan-stanley-new.svg"
+  },
+  "salesforce": {
+    "local": "/assets/source-logos/salesforce.svg",
+    "source": "https://logoapi.sh/salesforce.com.svg?fallback=404"
+  },
+  "nvidia": {
+    "local": "/assets/source-logos/nvidia.svg",
+    "source": "https://logoapi.sh/nvidia.com.svg?fallback=404"
+  },
+  "bcg": {
+    "local": null,
+    "source": null
+  },
+  "apple": {
+    "local": "/assets/source-logos/apple.svg",
+    "source": "https://logoapi.sh/apple.com.svg?fallback=404"
+  },
+  "intel": {
+    "local": "/assets/source-logos/intel.svg",
+    "source": "https://logoapi.sh/intel.com.svg?fallback=404"
+  },
+  "barclays": {
+    "local": null,
+    "source": null
+  },
+  "amazon": {
+    "local": "/assets/source-logos/amazon.svg",
+    "source": "https://logoapi.sh/amazon.com.svg?fallback=404"
+  },
+  "jpmorgan-chase": {
+    "local": "/assets/source-logos/jpmorgan-chase.svg",
+    "source": "https://logoapi.sh/jpmorganchase.com.svg?fallback=404"
+  },
+  "ey": {
+    "local": null,
+    "source": null
+  },
+  "ibm": {
+    "local": "/assets/source-logos/ibm.svg",
+    "source": "https://logoapi.sh/ibm.com.svg?fallback=404"
+  },
+  "dell": {
+    "local": "/assets/source-logos/dell.svg",
+    "source": "https://logoapi.sh/dell.com.svg?fallback=404"
+  },
+  "cisco": {
+    "local": "/assets/source-logos/cisco.svg",
+    "source": "https://logoapi.sh/cisco.com.svg?fallback=404"
+  },
+  "microsoft": {
+    "local": "/assets/source-logos/microsoft.svg",
+    "source": "https://logoapi.sh/microsoft.com.svg?fallback=404"
+  },
+  "workday": {
+    "local": "/assets/source-logos/workday.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/workday-logo.svg"
+  },
+  "greenhouse": {
+    "local": null,
+    "source": null
+  },
+  "lever": {
+    "local": null,
+    "source": null
+  },
+  "ashby": {
+    "local": "/assets/source-logos/ashby.svg",
+    "source": "https://logoapi.sh/ashbyhq.com.svg?fallback=404"
+  },
+  "sap-successfactors": {
+    "local": null,
+    "source": null
+  },
+  "oracle-cloud": {
+    "local": "/assets/source-logos/oracle-cloud.svg",
+    "source": "https://cdn.worldvectorlogo.com/logos/oracle-logo.svg"
+  },
+  "icims": {
+    "local": null,
+    "source": null
+  },
+  "smartrecruiters": {
+    "local": null,
+    "source": null
+  },
+  "taleo": {
+    "local": null,
+    "source": null
+  },
+  "avature": {
+    "local": null,
+    "source": null
+  },
+  "phenom": {
+    "local": null,
+    "source": null
+  },
+  "eightfold": {
+    "local": null,
+    "source": null
+  },
+  "workable": {
+    "local": null,
+    "source": null
+  },
+  "jobvite": {
+    "local": null,
+    "source": null
+  },
+  "adp-recruiting": {
+    "local": "/assets/source-logos/adp-recruiting.svg",
+    "source": "https://logoapi.sh/adp.com.svg?fallback=404"
+  },
+  "ukg-recruiting": {
+    "local": null,
+    "source": null
+  },
+  "dayforce": {
+    "local": null,
+    "source": null
+  },
+  "bamboohr": {
+    "local": null,
+    "source": null
+  },
+  "recruitee": {
+    "local": null,
+    "source": null
+  },
+  "personio": {
+    "local": "/assets/source-logos/personio.svg",
+    "source": "https://logoapi.sh/personio.com.svg?fallback=404"
+  },
+  "teamtailor": {
+    "local": null,
+    "source": null
+  },
+  "pinpoint": {
+    "local": null,
+    "source": null
+  },
+  "jazzhr": {
+    "local": null,
+    "source": null
+  },
+  "breezyhr": {
+    "local": null,
+    "source": null
+  },
+  "rippling": {
+    "local": "/assets/source-logos/rippling.svg",
+    "source": "https://logoapi.sh/rippling.com.svg?fallback=404"
+  },
+  "darwinbox": {
+    "local": null,
+    "source": null
+  },
+  "pageup": {
+    "local": null,
+    "source": null
+  },
+  "cornerstone": {
+    "local": null,
+    "source": null
+  },
+  "wellfound": {
+    "local": "/assets/source-logos/wellfound.svg",
+    "source": "https://logoapi.sh/wellfound.com.svg?fallback=404"
+  },
+  "we-work-remotely": {
+    "local": null,
+    "source": null
+  },
+  "trakstar-hire": {
+    "local": null,
+    "source": null
+  },
+  "ambitionbox": {
+    "local": null,
+    "source": null
+  },
+  "ripplehire": {
+    "local": null,
+    "source": null
+  },
+  "peoplestrong": {
+    "local": null,
+    "source": null
+  },
+  "foundit": {
+    "local": null,
+    "source": null
+  },
+  "tal-net": {
+    "local": null,
+    "source": null
+  },
+  "talentrecruit": {
+    "local": null,
+    "source": null
+  },
+  "turbohire": {
+    "local": null,
+    "source": null
+  },
+  "freshteam": {
+    "local": null,
+    "source": null
+  },
+  "tallite": {
+    "local": null,
+    "source": null
+  }
+}
